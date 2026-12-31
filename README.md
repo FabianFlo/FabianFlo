@@ -27,7 +27,7 @@ Egresé de Ingeniería en Informática en Duoc UC en 2024.
 ## Cómo trabajo
 
 <p align="center">
-  <img src="./assets/como-trabajo.svg" width="640" alt="Escucho a quien usa el sistema, construyo con errores visibles, despliego con todo documentado y acompaño ya en producción." />
+  <img src="./assets/etapas-trabajo.svg" width="640" alt="Escucho a quien usa el sistema, construyo con errores visibles, despliego con todo documentado y acompaño ya en producción." />
 </p>
 
 ## Tecnologías

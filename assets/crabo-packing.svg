@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" role="img" aria-labelledby="t d">
+<title id="t">Fabián Flores, desarrollador Full Stack</title>
+<desc id="d">Crabo, un cangrejo naranjo, timbra en una línea de packing cajas de datos de ERP, SQL, API, CSV, XLS y PDF. Entran como datos sueltos y salen listas para usar.</desc>
+<style>
+text{font-family:"Segoe UI",-apple-system,"Helvetica Neue",Arial,sans-serif}
+.lbl{font:700 24px ui-monospace,Consolas,Menlo,monospace;text-anchor:middle}
+.box{animation:move 18s infinite linear}
+.raw{animation:raw 18s infinite linear}
+.done{animation:done 18s infinite linear}
+.belt{animation:belt 3s infinite}
+.arm{transform:rotate(-34deg);animation:arm 3s infinite ease-in-out}
+.wave{animation:wave 3s infinite ease-in-out}
+.body{animation:body 3s infinite ease-in-out}
+.eyes{transform-origin:0 -8px;animation:blink 5s infinite}
+.puff{opacity:0;animation:puff 3s infinite}
+@keyframes move{0.000%{transform:translateX(-155px);animation-timing-function:cubic-bezier(.5,0,.3,1)}7.500%{transform:translateX(70px)}16.667%{transform:translateX(70px);animation-timing-function:cubic-bezier(.5,0,.3,1)}24.167%{transform:translateX(295px)}33.333%{transform:translateX(295px);animation-timing-function:cubic-bezier(.5,0,.3,1)}40.833%{transform:translateX(520px)}50.000%{transform:translateX(520px);animation-timing-function:cubic-bezier(.5,0,.3,1)}57.500%{transform:translateX(745px)}66.667%{transform:translateX(745px);animation-timing-function:cubic-bezier(.5,0,.3,1)}74.167%{transform:translateX(970px)}83.333%{transform:translateX(970px);animation-timing-function:cubic-bezier(.5,0,.3,1)}90.833%{transform:translateX(1195px)}100%{transform:translateX(1195px)}}
+@keyframes raw{0%,45.33%{opacity:1}45.38%,100%{opacity:0}}
+@keyframes done{0%,45.33%{opacity:0}45.38%,100%{opacity:1}}
+@keyframes belt{0%{transform:translateX(0);animation-timing-function:cubic-bezier(.5,0,.3,1)}45%,100%{transform:translateX(225px)}}
+@keyframes arm{0%,50%{transform:rotate(-34deg)}63%{transform:rotate(-46deg);animation-timing-function:ease-in}72%,78%{transform:rotate(0deg)}92%,100%{transform:rotate(-34deg)}}
+@keyframes wave{0%,60%,100%{transform:rotate(0deg)}20%,45%{transform:rotate(-9deg)}72%{transform:rotate(12deg)}}
+@keyframes body{0%,60%,90%,100%{transform:translateY(0)}66%{transform:translateY(-5px)}73%{transform:translateY(5px)}}
+@keyframes blink{0%,94%,100%{transform:scaleY(1)}97%{transform:scaleY(.1)}}
+@keyframes puff{0%,71%{opacity:0}73%{opacity:1}86%,100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs><clipPath id="card"><rect width="900" height="420" rx="20"/></clipPath><clipPath id="b"><rect y="330" width="900" height="26"/></clipPath></defs>
+<g clip-path="url(#card)">
+<rect width="900" height="420" fill="#0b0d0e"/>
+<text x="46" y="88" font-size="58" font-weight="700" letter-spacing="-2" fill="#e8e6df">Fabián Flores</text>
+<text x="48" y="130" font-size="25" fill="#9fb1b8">Full Stack · integraciones y automatización</text>
+<g transform="translate(6 -22)"><path d="M612 152H842A16 16 0 0 1 858 168V218A16 16 0 0 1 842 234H626A16 16 0 0 1 610 218V212L584 216L596 196V168A16 16 0 0 1 612 152Z" fill="#e8e6df"/>
+<text x="616" y="186" font-size="22" font-weight="600" fill="#14181a">¿trabajando duro o</text><text x="616" y="215" font-size="22" font-weight="600" fill="#14181a">durando en el trabajo?</text></g>
+<g transform="translate(408 276)">
+<path d="M-44 14L-66 26L-70 50" fill="none" stroke="#1c1512" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/><path d="M-44 14L-66 26L-70 50" fill="none" stroke="#e8650f" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/><path d="M-32 26L-46 38L-48 52" fill="none" stroke="#1c1512" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/><path d="M-32 26L-46 38L-48 52" fill="none" stroke="#e8650f" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/><path d="M44 14L66 26L70 50" fill="none" stroke="#1c1512" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/><path d="M44 14L66 26L70 50" fill="none" stroke="#e8650f" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/><path d="M32 26L46 38L48 52" fill="none" stroke="#1c1512" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/><path d="M32 26L46 38L48 52" fill="none" stroke="#e8650f" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="body">
+<g transform="translate(-48 -14)"><g class="wave"><path d="M4 4L-20 -20" stroke="#1c1512" stroke-width="24" stroke-linecap="round"/><path d="M4 4L-20 -20" stroke="#f47a1c" stroke-width="16" stroke-linecap="round"/><path transform="translate(-22 -22) rotate(-14)" d="M0 0C-20 -4 -31 -24 -25 -45C-21 -60 -9 -70 3 -72C-3 -60 -3 -50 3 -42C9 -50 17 -57 27 -58C35 -38 24 -6 0 0Z" fill="#f47a1c" stroke="#1c1512" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/></g></g>
+<ellipse rx="60" ry="43" fill="#f47a1c" stroke="#1c1512" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M-40 -20C-28 -33 -10 -36 4 -35" fill="none" stroke="#ffab66" stroke-width="6" stroke-linecap="round"/>
+<g class="eyes"><ellipse cx="-19" cy="-8" rx="7" ry="11" fill="#1c1512"/><ellipse cx="19" cy="-8" rx="7" ry="11" fill="#1c1512"/><circle cx="-17" cy="-12" r="2.8" fill="#fff"/><circle cx="21" cy="-12" r="2.8" fill="#fff"/></g>
+<path d="M-9 10Q0 19 9 10" fill="none" stroke="#1c1512" stroke-width="4" stroke-linecap="round"/>
+</g></g>
+<g clip-path="url(#b)"><rect y="330" width="900" height="26" fill="#282f32"/><g class="belt"><path d="M-225 330l-12 26" stroke="#465157" stroke-width="4"/><path d="M-180 330l-12 26" stroke="#465157" stroke-width="4"/><path d="M-135 330l-12 26" stroke="#465157" stroke-width="4"/><path d="M-90 330l-12 26" stroke="#465157" stroke-width="4"/><path d="M-45 330l-12 26" stroke="#465157" stroke-width="4"/><path d="M0 330l-12 26" stroke="#465157" stroke-width="4"/><path d="M45 330l-12 26" stroke="#465157" stroke-width="4"/><path d="M90 330l-12 26" stroke="#465157" stroke-width="4"/><path d="M135 330l-12 26" stroke="#465157" stroke-width="4"/><path d="M180 330l-12 26" stroke="#465157" stroke-width="4"/><path d="M225 330l-12 26" stroke="#465157" stroke-width="4"/><path d="M270 330l-12 26" stroke="#465157" stroke-width="4"/><path d="M315 330l-12 26" stroke="#465157" stroke-width="4"/><path d="M360 330l-12 26" stroke="#465157" stroke-width="4"/><path d="M405 330l-12 26" stroke="#465157" stroke-width="4"/><path d="M450 330l-12 26" stroke="#465157" stroke-width="4"/><path d="M495 330l-12 26" stroke="#465157" stroke-width="4"/><path d="M540 330l-12 26" stroke="#465157" stroke-width="4"/><path d="M585 330l-12 26" stroke="#465157" stroke-width="4"/><path d="M630 330l-12 26" stroke="#465157" stroke-width="4"/><path d="M675 330l-12 26" stroke="#465157" stroke-width="4"/><path d="M720 330l-12 26" stroke="#465157" stroke-width="4"/><path d="M765 330l-12 26" stroke="#465157" stroke-width="4"/><path d="M810 330l-12 26" stroke="#465157" stroke-width="4"/><path d="M855 330l-12 26" stroke="#465157" stroke-width="4"/><path d="M900 330l-12 26" stroke="#465157" stroke-width="4"/></g></g>
+<path d="M0 330H900M0 356H900" stroke="#465157" stroke-width="3"/>
+<g class="box" style="transform:translateX(-155px);animation-delay:-0s">
+<g class="raw" style="opacity:1;animation-delay:-0s"><rect x="-48" y="264" width="96" height="66" rx="8" fill="#14181a" stroke="#6f777b" stroke-width="2.5" stroke-dasharray="7 6"/><text x="0" y="306" class="lbl" fill="#92999c">ERP</text></g>
+<g class="done" style="opacity:0;animation-delay:-0s"><rect x="-48" y="264" width="96" height="66" rx="8" fill="#d9b98a" stroke="#1c1512" stroke-width="3"/><path d="M-46 282H46" stroke="#a98659" stroke-width="3"/><text x="0" y="314" class="lbl" fill="#2a1d12">ERP</text><circle cx="42" cy="266" r="15" fill="#3fa66b" stroke="#0b0d0e" stroke-width="3"/><path d="M35 266l5 5 9-10" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+</g>
+<g class="box" style="transform:translateX(70px);animation-delay:-3s">
+<g class="raw" style="opacity:1;animation-delay:-3s"><rect x="-48" y="264" width="96" height="66" rx="8" fill="#14181a" stroke="#6f777b" stroke-width="2.5" stroke-dasharray="7 6"/><text x="0" y="306" class="lbl" fill="#92999c">SQL</text></g>
+<g class="done" style="opacity:0;animation-delay:-3s"><rect x="-48" y="264" width="96" height="66" rx="8" fill="#d9b98a" stroke="#1c1512" stroke-width="3"/><path d="M-46 282H46" stroke="#a98659" stroke-width="3"/><text x="0" y="314" class="lbl" fill="#2a1d12">SQL</text><circle cx="42" cy="266" r="15" fill="#3fa66b" stroke="#0b0d0e" stroke-width="3"/><path d="M35 266l5 5 9-10" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+</g>
+<g class="box" style="transform:translateX(295px);animation-delay:-6s">
+<g class="raw" style="opacity:1;animation-delay:-6s"><rect x="-48" y="264" width="96" height="66" rx="8" fill="#14181a" stroke="#6f777b" stroke-width="2.5" stroke-dasharray="7 6"/><text x="0" y="306" class="lbl" fill="#92999c">API</text></g>
+<g class="done" style="opacity:0;animation-delay:-6s"><rect x="-48" y="264" width="96" height="66" rx="8" fill="#d9b98a" stroke="#1c1512" stroke-width="3"/><path d="M-46 282H46" stroke="#a98659" stroke-width="3"/><text x="0" y="314" class="lbl" fill="#2a1d12">API</text><circle cx="42" cy="266" r="15" fill="#3fa66b" stroke="#0b0d0e" stroke-width="3"/><path d="M35 266l5 5 9-10" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+</g>
+<g class="box" style="transform:translateX(520px);animation-delay:-9s">
+<g class="raw" style="opacity:0;animation-delay:-9s"><rect x="-48" y="264" width="96" height="66" rx="8" fill="#14181a" stroke="#6f777b" stroke-width="2.5" stroke-dasharray="7 6"/><text x="0" y="306" class="lbl" fill="#92999c">CSV</text></g>
+<g class="done" style="opacity:1;animation-delay:-9s"><rect x="-48" y="264" width="96" height="66" rx="8" fill="#d9b98a" stroke="#1c1512" stroke-width="3"/><path d="M-46 282H46" stroke="#a98659" stroke-width="3"/><text x="0" y="314" class="lbl" fill="#2a1d12">CSV</text><circle cx="42" cy="266" r="15" fill="#3fa66b" stroke="#0b0d0e" stroke-width="3"/><path d="M35 266l5 5 9-10" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+</g>
+<g class="box" style="transform:translateX(745px);animation-delay:-12s">
+<g class="raw" style="opacity:0;animation-delay:-12s"><rect x="-48" y="264" width="96" height="66" rx="8" fill="#14181a" stroke="#6f777b" stroke-width="2.5" stroke-dasharray="7 6"/><text x="0" y="306" class="lbl" fill="#92999c">XLS</text></g>
+<g class="done" style="opacity:1;animation-delay:-12s"><rect x="-48" y="264" width="96" height="66" rx="8" fill="#d9b98a" stroke="#1c1512" stroke-width="3"/><path d="M-46 282H46" stroke="#a98659" stroke-width="3"/><text x="0" y="314" class="lbl" fill="#2a1d12">XLS</text><circle cx="42" cy="266" r="15" fill="#3fa66b" stroke="#0b0d0e" stroke-width="3"/><path d="M35 266l5 5 9-10" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+</g>
+<g class="box" style="transform:translateX(970px);animation-delay:-15s">
+<g class="raw" style="opacity:0;animation-delay:-15s"><rect x="-48" y="264" width="96" height="66" rx="8" fill="#14181a" stroke="#6f777b" stroke-width="2.5" stroke-dasharray="7 6"/><text x="0" y="306" class="lbl" fill="#92999c">PDF</text></g>
+<g class="done" style="opacity:1;animation-delay:-15s"><rect x="-48" y="264" width="96" height="66" rx="8" fill="#d9b98a" stroke="#1c1512" stroke-width="3"/><path d="M-46 282H46" stroke="#a98659" stroke-width="3"/><text x="0" y="314" class="lbl" fill="#2a1d12">PDF</text><circle cx="42" cy="266" r="15" fill="#3fa66b" stroke="#0b0d0e" stroke-width="3"/><path d="M35 266l5 5 9-10" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+</g>
+<g class="puff" stroke="#f2c14e" stroke-width="5" stroke-linecap="round"><path d="M462 254l-10 -8M582 246l12 -5M574 232l5 -10"/></g>
+<g transform="translate(456 258)"><g class="arm"><path d="M0 0L52 -26" stroke="#1c1512" stroke-width="24" stroke-linecap="round"/><path d="M0 0L52 -26" stroke="#f47a1c" stroke-width="16" stroke-linecap="round"/><path d="M58 -30V-8" stroke="#1c1512" stroke-width="16"/><path d="M58 -30V-8" stroke="#b9a27c" stroke-width="9"/><rect x="38" y="-12" width="52" height="17" rx="4" fill="#3fa66b" stroke="#1c1512" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/><path transform="translate(54 -20) rotate(22) scale(.85)" d="M0 0C-20 -4 -31 -24 -25 -45C-21 -60 -9 -70 3 -72C-3 -60 -3 -50 3 -42C9 -50 17 -57 27 -58C35 -38 24 -6 0 0Z" fill="#f47a1c" stroke="#1c1512" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/></g></g>
+<text x="46" y="394" font-size="22" fill="#92999c">entran datos sueltos</text>
+<text x="854" y="394" font-size="22" text-anchor="end" fill="#92999c">sale información lista</text>
+</g>
+<rect x="1" y="1" width="898" height="418" rx="19" fill="none" stroke="#282f32" stroke-width="2"/>
+</svg>
